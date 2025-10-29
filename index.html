@@ -1,0 +1,68 @@
+<!-- Jovelly Pino -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core Likes</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Networking</h1>
+    </header>
+    <main class="flex-row">
+        <!-- Contenedor de la izquierda -->
+        <div class="flex-column izq">
+            <img class="img-user" src="/media/cris.jpg" alt="foto perfil">
+            <h2>Cristina Scabbia</h2>
+        </div>
+
+        <!-- Contenedor de la derecha -->
+        <div class="flex-column der">
+            <h1>Your feed</h1>
+            <div class="card flex-column">
+                <div class="flex-row">
+                    <h2>Ezio Auditore</h2>
+                    <div class="flex-row likes-contador">
+                        <p>
+                            <span class="like">0 </span>like(s)
+                        </p>
+                        <button onclick="likes(this)">Like</button>
+                    </div>
+                </div>
+                <p>Acabo de configurar este nuevo bot de Discord, cuéntenme que opinan ustedes. <a href="#">link</a></p>
+            </div>
+            <div class="card flex-column">
+                <div class="flex-row">
+                    <h2>Andrea Ferro</h2>
+                    <div class="flex-row likes-contador">
+                        <p>
+                            <span class="like">0 </span>like(s)
+                        </p>
+                        <button onclick="likes(this)">Like</button>
+                    </div>
+                </div>
+                <p>Acabo de terminar este <a href="#">nuevo comic</a>, denle un vistazo.</p>
+            </div>
+            <div class="card flex-column">
+                <div class="flex-row">
+                    <h2>Simone Simmons</h2>
+                    <div class="flex-row likes-contador">
+                        <p>
+                            <span class="like"> 0 </span>like(s)
+                        </p>
+                        <button onclick="likes(this)">Like</button>
+                    </div>
+                </div>
+                <p>No puedo dejar de escuchar este <a href="#">album</a>. ¿A quién más le gusta?</p>
+            </div>
+
+    </main>
+
+    <script src="/js/script.js"></script>
+</body>
+
+</html>
